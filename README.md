@@ -70,24 +70,3 @@ flutter run --release
 4. The Python server will register the state change, pull the payload via FTP, and instantly render the image on your desktop monitor.
 
 ---
-
-## Repository Structure
-
-```text
-AirGesture-Media-Transfer/
-│
-├── python_server/
-│   ├── server.py                 # Core FTP ingestion server
-│   ├── gesture_server.py         # Async WebSocket server for remote CV processing
-│   ├── gesture_listener.py       # Local CV engine and OS file execution
-│   └── requirements.txt          
-│
-├── flutter_client/
-│   ├── lib/
-│   │   ├── main.dart             # Flutter UI and state management
-│   │   └── network_service.dart  # FTP and WebSocket client logic
-│   └── pubspec.yaml
-│
-└── README.md
-```
-

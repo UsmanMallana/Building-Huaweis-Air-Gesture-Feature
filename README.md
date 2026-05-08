@@ -3,14 +3,12 @@
 ## System Objective
 This project replicates and reverse-engineers the flagship "Air Gesture" media sharing technology (popularized by OEMs like Huawei). It establishes a zero-touch, cross-device pipeline allowing a user to physically "grab" a media file or screenshot from their mobile device in mid-air and instantly pull it onto their desktop environment using computer vision and local network protocols.
 
-## 📺 Side-by-Side Comparison
-*(Custom Python/Flutter Implementation)*
+## Side-by-Side Comparison
+*(Custom Python/Flutter Implementation vs Official Tech Demo)*
 
-<div align="center">
-  <video src="UWCV1390.mov" autoplay loop muted playsinline style="max-width: 100%; border-radius: 8px;">
-    Your browser does not support the video tag.
-  </video>
-</div>
+<!-- INSTRUCTION: Drag and drop your UWCV1390.MOV file directly into the GitHub web editor right below this line. GitHub will automatically generate a link that looks like https://github.com/user-attachments/... and embed the video automatically! -->
+
+[https://github.com/user-attachments/assets/UWCV1390.mov](https://github.com/user-attachments/assets/2aa51364-5828-4936-af3e-80f20fa05d9a)
 
 ---
 
@@ -90,8 +88,6 @@ AirGesture-Media-Transfer/
 │   │   └── network_service.dart  # FTP and WebSocket client logic
 │   └── pubspec.yaml
 │
-├── demo/
-│   └── air_gesture_demo.mov      # Visual comparison and system demonstration
-│
 └── README.md
 ```
+
